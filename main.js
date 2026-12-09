@@ -62,7 +62,7 @@ const BGM_TRACKS = {
   intermediate: './maou_bgm_8bit05（たたかい）.mp3',
   advanced: './maou_bgm_8bit07（けっせん）.mp3',
   survival: './maou_bgm_8bit07（けっせん）.mp3',
-  result: '../魔王魂BGM/maou_bgm_8bit25（bravery heart ファミコン）.mp3'
+  result: './maou_bgm_8bit25（bravery heart ファミコン）.mp3'
 };
 
 function playBgm(trackKey) {
